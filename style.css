@@ -1,0 +1,55 @@
+/* Paleta original */
+:root {
+    --cor-dourado: #c9a86a;
+    --cor-escura: #0e0e0e;
+    --cor-marrom: #6e4c2e;
+}
+
+/* HERO */
+.hero {
+    height: 85vh;
+    background: url('../img/hero.jpg') center/cover no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+/* Ajuste do texto do hero */
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Títulos das seções */
+.section-title {
+    font-weight: 700;
+    color: var(--cor-marrom);
+}
+
+/* Cards */
+.card-custom {
+    border: 2px solid var(--cor-dourado);
+    transition: 0.3s;
+}
+
+.card-custom:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+/* Seção acervos */
+.acervo-section {
+    background: var(--cor-escura);
+}
+
+/* Footer */
+footer {
+    font-size: 0.9rem;
+}
